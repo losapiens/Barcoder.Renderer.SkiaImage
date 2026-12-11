@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Barcoder.Renderer.SkiaImage/Barcoder.Renderer.SkiaImage.csproj" />
+  <Project Path="tests/Barcoder.Renderer.SkiaImage.Tests/Barcoder.Renderer.SkiaImage.Tests.csproj" />
+</Solution>

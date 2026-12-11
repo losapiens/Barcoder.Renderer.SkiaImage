@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+	<!-- NuGet Package Metadata -->
+	<PackageId>Barcoder.Renderer.SkiaImage</PackageId>
+    <Version>1.0.0</Version>
+	<Title>Barcoder.Renderer.SkiaImage</Title>
+	<Product>Barcoder.Renderer.SkiaImage</Product>
+	<Authors>Losapiens</Authors>
+	<Company>$(Authors)</Company>
+    <Copyright>Copyright (c) 2026 Losapiens</Copyright>
+    <Description>Cross-platform SkiaSharp image renderer for Barcoder (.NET 8+), supporting 1D and 2D barcodes across PNG, JPEG, WebP, BMP, and GIF formats.</Description>
+    <PackageTags>barcoder;barcode;qrcode;datamatrix;ean;code128;skiasharp;skia;renderer;image;png;jpeg;webp;bmp;gif;dotnet8</PackageTags>
+
+    <!-- Debug Symbols (.snupkg) & XML Docs -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+
+    <!-- Readme & License -->
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+	<PackageLicenseFile>LICENSE</PackageLicenseFile>
+
+ </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\"  />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Barcoder" Version="3.0.0" />
+    <PackageReference Include="SkiaSharp" Version="4.159.0" />
+  </ItemGroup>
+
+</Project>
