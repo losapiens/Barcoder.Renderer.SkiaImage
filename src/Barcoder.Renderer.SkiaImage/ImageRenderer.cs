@@ -208,10 +208,15 @@ namespace Barcoder.Renderer.SkiaImage
                 // offset 30 (BI_RGB = 0) thanks to header.Clear()
                 BinaryPrimitives.WriteInt32LittleEndian(header.Slice(34, 4), pixelDataSize);
 
-                outputStream.Write(header);
-
                 ReadOnlySpan<byte> pixelSpan = source.GetPixelSpan();
-                outputStream.Write(pixelSpan);
+
+                #if NETSTANDARD2_0
+                    outputStream.Write(header.ToArray(), 0, header.Length);
+                    outputStream.Write(pixelSpan.ToArray(), 0, pixelSpan.Length);
+                #else
+                    outputStream.Write(header);
+                    outputStream.Write(pixelSpan);
+                #endif
             }
             finally
             {

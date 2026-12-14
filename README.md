@@ -4,6 +4,7 @@ A lightweight, cross-platform **SkiaSharp** image renderer for [Barcoder](https:
 
 ## Features
 
+- **Broad Framework Compatibility**: Multi-targeted for `.NET Standard 2.0` (compatible with `.NET Framework 4.6.2+`, `.NET Core 2.0+`, `.NET 5/6/7`) and `.NET 8+` (`net8.0`, `net9.0`, `net10.0`).
 - **1D & 2D Barcode Support**: Renders all barcode types supported by `Barcoder` (Code 128, EAN-8, EAN-13, QR Code, DataMatrix, PDF417, Aztec, etc.).
 - **Multiple Image Formats**: Native encoding for **PNG**, **JPEG**, and **WebP** via SkiaSharp, plus built-in self-contained encoders for **BMP** and **GIF**.
 - **EAN Human-Readable Text**: Optional text rendering below EAN-8 and EAN-13 barcodes with customizable font family.

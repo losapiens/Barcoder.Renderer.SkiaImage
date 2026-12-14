@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
-    <LangVersion>latest</LangVersion>
+	<TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>    
+	<LangVersion>latest</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
 
@@ -14,8 +14,16 @@
 	<Authors>Losapiens</Authors>
 	<Company>$(Authors)</Company>
     <Copyright>Copyright (c) 2026 Losapiens</Copyright>
-    <Description>Cross-platform SkiaSharp image renderer for Barcoder (.NET 8+), supporting 1D and 2D barcodes across PNG, JPEG, WebP, BMP, and GIF formats.</Description>
-    <PackageTags>barcoder;barcode;qrcode;datamatrix;ean;code128;skiasharp;skia;renderer;image;png;jpeg;webp;bmp;gif;dotnet8</PackageTags>
+    <Description>Cross-platform SkiaSharp image renderer for Barcoder (.NET Standard 2.0 / .NET 8+), supporting 1D and 2D barcodes across PNG, JPEG, WebP, BMP, and GIF formats.</Description>
+	<PackageTags>barcoder;barcode;qrcode;datamatrix;ean;code128;skiasharp;skia;renderer;image;png;jpeg;webp;bmp;gif;netstandard;netstandard20;dotnet8</PackageTags>
+	<PackageReleaseNotes>Initial release: cross-platform SkiaSharp image renderer for Barcoder (.NET Standard 2.0 / .NET 8+) supporting PNG, JPEG, WebP, BMP, and GIF formats, custom margins, and EAN-8/EAN-13 human-readable text.</PackageReleaseNotes>
+
+	  <!-- Repository & SourceLink -->
+    <PackageProjectUrl>https://github.com/losapiens/Barcoder.Renderer.SkiaImage</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/losapiens/Barcoder.Renderer.SkiaImage.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
 
     <!-- Debug Symbols (.snupkg) & XML Docs -->
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
